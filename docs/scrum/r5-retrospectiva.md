@@ -27,7 +27,7 @@ evidencia disponible o por la entrada del equipo.
 
 | Que salio bien | Que no salio bien | Problemas encontrados | Como se resolvieron o no | Que cambiar para mejorar |
 |---|---|---|---|---|
-| Alcance pequeno y pruebas manuales claras. | Se registro evidencia GitHub tarde. | La evidencia de commits y avance R-3 se actualizo despues de completar historias, no inmediatamente al terminar cada HU. | Se registro posteriormente en R-3 y R-4; queda como mejora de proceso para el siguiente Sprint. | Actualizar R-3 al terminar cada HU. |
+| Alcance pequeno y pruebas manuales claras. | Se registro evidencia GitHub tarde. | La evidencia de commits y avance R-3 se actualizo despues de completar historias, no inmediatamente al terminar cada HU. | Se registro posteriormente en R-3, R-4, matriz, reporte y archivos de pruebas manuales. | Actualizar R-3 al terminar cada HU. |
 
 ## Que salio bien
 

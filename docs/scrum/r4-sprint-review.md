@@ -36,13 +36,13 @@ terminados".
 | ID | Item / historia | Evidencia revisada | Motivo | Accion propuesta |
 |---|---|---|---|---|
 | PB-FUT-001 | Guardar lista al recargar | Feedback de Sprint Review | Fuera del alcance del Sprint 1; no se implemento persistencia por decision de alcance. | Volver al Product Backlog futuro. |
-| DOC-001 | Evidencia manual detallada | R-3 indica pendientes en `specs/001-lista-compras/manual-tests/` | Las pruebas fueron informadas y aceptadas, pero falta archivo de evidencia detallada. | Completar evidencia si el docente la requiere. |
+| DOC-001 | Issues o PR remotos | Plantillas GitHub locales agregadas en `.github/` | La extension Scrum indica creacion manual; no se crearon recursos remotos por API. | Crear issues o PR manualmente si el docente los requiere. |
 
 ## Demo presentada
 
 | Funcion / incremento | Presentado por | Evidencia | Resultado |
 |---|---|---|---|
-| Agregar productos a la lista | Estudiante A / Estudiante B | Entrada del usuario; commit `7a466c5`; `index.html`, `app.js`, `styles.css` | Demo presentada; HU-001 aceptada. |
+| Agregar productos a la lista | Estudiante A / Estudiante B | Entrada del usuario; commit `7a466c5`; `index.html`, `js/app.js`, `css/styles.css` | Demo presentada; HU-001 aceptada. |
 | Validar campo obligatorio | Estudiante A / Estudiante B | Entrada del usuario; R-3; commit `7a466c5` | Demo presentada; validacion aceptada. |
 | Marcar y desmarcar producto comprado | Estudiante A / Estudiante B | Entrada del usuario; R-3; commit `5e41a88` | Demo presentada; HU-002 aceptada. |
 | Ver contador de productos pendientes | Estudiante A / Estudiante B | Entrada del usuario; R-3; commit `5e41a88` | Demo presentada; contador aceptado. |
@@ -78,5 +78,5 @@ terminados, indicar si pasan al siguiente Sprint o vuelven al Product Backlog.
 ## Adaptaciones para el siguiente Sprint
 
 - Evaluar persistencia local para conservar la lista al recargar.
-- Completar evidencia manual detallada si se requiere para cierre academico.
+- Usar las plantillas GitHub locales para crear issues o PR remotos si el docente los requiere.
 - Preparar R-5 Retrospective con aprendizajes del Sprint 1.

@@ -61,7 +61,7 @@ Crear una aplicacion local llamada Lista de compras que permita a un usuario agr
 | Herramienta / recurso | Uso esperado | Estado |
 |---|---|---|
 | Spec Kit | Mantener especificacion, plan, tareas y trazabilidad inicial del proyecto. | Definido |
-| GitHub | Evidencia manual de trabajo mediante repositorio, commits, issues o pull requests si el equipo los registra. | Definido por usuario; URL pendiente |
+| GitHub | Evidencia manual de trabajo mediante repositorio, commits, ramas, issues o pull requests si el equipo los registra. | Definido por usuario; `https://github.com/borysinho/sdd-ejemplo-lista-compras` |
 | `docs/scrum/` | Carpeta planificada para registros Scrum R-1 a R-5 y matriz de trazabilidad. | Planificado en `tasks.md` |
 
 ### Desarrollo del software
@@ -77,9 +77,9 @@ Crear una aplicacion local llamada Lista de compras que permita a un usuario agr
 
 | Elemento | Registro |
 |---|---|
-| Repositorio | Pendiente |
-| Ramas / estrategia de versionamiento | Rama logica declarada en Spec Kit: `001-lista-compras`; estrategia GitHub pendiente |
-| Issues / Pull Requests / commits como evidencia | GitHub se usara como evidencia manual, segun entrada del usuario. No se crearon recursos remotos. |
+| Repositorio | `https://github.com/borysinho/sdd-ejemplo-lista-compras` |
+| Ramas / estrategia de versionamiento | `main` como entrega revisable; `feat/hu-001-agregar-producto`, `feat/hu-002-marcar-comprado`, `docs/scrum-evidence` y `sprint-1-entrega` como evidencia de avance. |
+| Issues / Pull Requests / commits como evidencia | Commits y ramas publicados como evidencia; plantillas locales GitHub disponibles en `.github/` para crear issues o PR manuales si se requieren. |
 
 ## Practicas de ingenieria
 
@@ -238,7 +238,7 @@ Formato F3: describir cada requerimiento funcional como
 | ID | Pendiente / riesgo | Impacto | Responsable |
 |---|---|---|---|
 | PR-001 | Responsable del registro no definido. | Bajo | Pendiente |
-| PR-002 | URL o nombre del repositorio GitHub no definido. | Medio | Pendiente |
-| PR-003 | Estrategia concreta de ramas, issues y pull requests no definida. | Medio | Pendiente |
+| PR-002 | URL o nombre del repositorio GitHub no definido. | Medio | Resuelto: `https://github.com/borysinho/sdd-ejemplo-lista-compras` |
+| PR-003 | Estrategia concreta de ramas, issues y pull requests no definida. | Medio | Resuelto parcialmente: ramas y plantillas GitHub definidas; issues/PR remotos quedan manuales. |
 | PR-004 | Definition of Done formal del equipo no definida. | Medio | Pendiente |
 | PR-005 | Asignacion detallada de tareas por integrante no definida. | Medio | Pendiente |
