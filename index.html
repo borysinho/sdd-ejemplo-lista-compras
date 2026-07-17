@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de compras</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app" aria-labelledby="app-title">
+    <section class="header">
+      <h1 id="app-title">Lista de compras</h1>
+      <p class="summary">
+        Productos pendientes:
+        <strong id="pending-count">0</strong>
+      </p>
+    </section>
+
+    <form id="product-form" class="product-form" novalidate>
+      <label for="product-name">Nombre de producto</label>
+      <div class="form-row">
+        <input
+          id="product-name"
+          name="productName"
+          type="text"
+          autocomplete="off"
+          placeholder="Ej. Leche"
+          aria-describedby="product-error"
+        >
+        <button type="submit">Agregar</button>
+      </div>
+      <p id="product-error" class="error" role="alert" aria-live="polite"></p>
+    </form>
+
+    <section class="list-section" aria-labelledby="list-title">
+      <h2 id="list-title">Productos agregados</h2>
+      <p id="empty-state" class="empty-state">Aun no hay productos en la lista.</p>
+      <ul id="product-list" class="product-list" aria-live="polite"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
