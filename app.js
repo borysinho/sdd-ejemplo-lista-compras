@@ -20,6 +20,16 @@ function createProduct(nombre) {
   };
 }
 
+function togglePurchased(productId, comprado) {
+  const product = products.find((currentProduct) => currentProduct.id === productId);
+
+  if (!product) {
+    return;
+  }
+
+  product.comprado = comprado;
+}
+
 function renderProducts() {
   productList.innerHTML = "";
   emptyState.classList.toggle("is-hidden", products.length > 0);
@@ -27,9 +37,22 @@ function renderProducts() {
 
   products.forEach((product) => {
     const item = document.createElement("li");
-    item.className = "product-item";
+    item.className = `product-item${product.comprado ? " is-purchased" : ""}`;
     item.dataset.productId = String(product.id);
     item.dataset.comprado = String(product.comprado);
+
+    const toggleLabel = document.createElement("label");
+    toggleLabel.className = "product-toggle";
+
+    const toggle = document.createElement("input");
+    toggle.className = "product-checkbox";
+    toggle.type = "checkbox";
+    toggle.checked = product.comprado;
+    toggle.dataset.productId = String(product.id);
+    toggle.setAttribute(
+      "aria-label",
+      `${product.comprado ? "Desmarcar" : "Marcar"} ${product.nombre} como comprado`,
+    );
 
     const name = document.createElement("span");
     name.className = "product-name";
@@ -39,7 +62,8 @@ function renderProducts() {
     status.className = "product-status";
     status.textContent = product.comprado ? "Comprado" : "Pendiente";
 
-    item.append(name, status);
+    toggleLabel.append(toggle, name);
+    item.append(toggleLabel, status);
     productList.append(item);
   });
 }
@@ -68,6 +92,15 @@ form.addEventListener("submit", (event) => {
   products.push(createProduct(productName));
   productNameInput.value = "";
   clearValidationError();
+  renderProducts();
+});
+
+productList.addEventListener("change", (event) => {
+  if (!event.target.classList.contains("product-checkbox")) {
+    return;
+  }
+
+  togglePurchased(Number(event.target.dataset.productId), event.target.checked);
   renderProducts();
 });
 
