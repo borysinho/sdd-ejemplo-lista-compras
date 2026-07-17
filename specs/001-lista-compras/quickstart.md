@@ -67,3 +67,5 @@ js/app.js
 
 - Data model: [data-model.md](./data-model.md)
 - UI behavior contract: [contracts/ui-contract.md](./contracts/ui-contract.md)
+- Manual acceptance evidence: [manual-tests](./manual-tests/)
+- Scrum evidence: [../../docs/scrum](../../docs/scrum/)

@@ -24,11 +24,11 @@
 
 **Purpose**: Create the static app skeleton and local documentation folders.
 
-- [ ] T001 Create static app directories `css/`, `js/`, and `docs/scrum/` at repository root
-- [ ] T002 Create base HTML document with linked stylesheet and scripts in `index.html`
-- [ ] T003 [P] Create base stylesheet file in `css/styles.css`
-- [ ] T004 [P] Create empty JavaScript module files in `js/state.js`, `js/actions.js`, and `js/app.js`
-- [ ] T005 [P] Create manual acceptance evidence directory in `specs/001-lista-compras/manual-tests/`
+- [x] T001 Create static app directories `css/`, `js/`, and `docs/scrum/` at repository root
+- [x] T002 Create base HTML document with linked stylesheet and scripts in `index.html`
+- [x] T003 [P] Create base stylesheet file in `css/styles.css`
+- [x] T004 [P] Create empty JavaScript module files in `js/state.js`, `js/actions.js`, and `js/app.js`
+- [x] T005 [P] Create manual acceptance evidence directory in `specs/001-lista-compras/manual-tests/`
 
 ---
 
@@ -38,10 +38,10 @@
 
 **CRITICAL**: No user story work can begin until this phase is complete.
 
-- [ ] T006 Add required UI regions for title, product form, validation message, pending count, empty state, and product list in `index.html`
-- [ ] T007 Implement in-memory product collection, id generation, product creation shape, and pending count selector in `js/state.js`
-- [ ] T008 Implement shared render function skeleton for empty state, product list, validation message, and pending count in `js/app.js`
-- [ ] T009 Add base responsive layout, form, list, empty state, error, pending, and purchased visual styles in `css/styles.css`
+- [x] T006 Add required UI regions for title, product form, validation message, pending count, empty state, and product list in `index.html`
+- [x] T007 Implement in-memory product collection, id generation, product creation shape, and pending count selector in `js/state.js`
+- [x] T008 Implement shared render function skeleton for empty state, product list, validation message, and pending count in `js/app.js`
+- [x] T009 Add base responsive layout, form, list, empty state, error, pending, and purchased visual styles in `css/styles.css`
 
 **Checkpoint**: Foundation ready - HU-001 and HU-002 implementation can now begin.
 
@@ -55,18 +55,18 @@
 
 ### Manual Tests for HU-001
 
-- [ ] T010 [P] [US1] Document manual test for adding a valid product in `specs/001-lista-compras/manual-tests/hu-001-add-valid.md`
-- [ ] T011 [P] [US1] Document manual test for rejecting an empty or spaces-only product name in `specs/001-lista-compras/manual-tests/hu-001-reject-empty.md`
-- [ ] T012 [P] [US1] Document manual test for listing multiple products in insertion order in `specs/001-lista-compras/manual-tests/hu-001-list-order.md`
+- [x] T010 [P] [US1] Document manual test for adding a valid product in `specs/001-lista-compras/manual-tests/hu-001-add-valid.md`
+- [x] T011 [P] [US1] Document manual test for rejecting an empty or spaces-only product name in `specs/001-lista-compras/manual-tests/hu-001-reject-empty.md`
+- [x] T012 [P] [US1] Document manual test for listing multiple products in insertion order in `specs/001-lista-compras/manual-tests/hu-001-list-order.md`
 
 ### Implementation for HU-001
 
-- [ ] T013 [US1] Implement name normalization and required-name validation for product creation in `js/actions.js`
-- [ ] T014 [US1] Implement add-product action that stores valid products as pending in `js/actions.js`
-- [ ] T015 [US1] Wire product form submit/click events to add-product action in `js/app.js`
-- [ ] T016 [US1] Render added products in insertion order with pending state in `js/app.js`
-- [ ] T017 [US1] Show validation feedback without changing the list when product name is invalid in `js/app.js`
-- [ ] T018 [US1] Run and record HU-001 manual acceptance results in `specs/001-lista-compras/manual-tests/hu-001-summary.md`
+- [x] T013 [US1] Implement name normalization and required-name validation for product creation in `js/actions.js`
+- [x] T014 [US1] Implement add-product action that stores valid products as pending in `js/actions.js`
+- [x] T015 [US1] Wire product form submit/click events to add-product action in `js/app.js`
+- [x] T016 [US1] Render added products in insertion order with pending state in `js/app.js`
+- [x] T017 [US1] Show validation feedback without changing the list when product name is invalid in `js/app.js`
+- [x] T018 [US1] Run and record HU-001 manual acceptance results in `specs/001-lista-compras/manual-tests/hu-001-summary.md`
 
 **Checkpoint**: HU-001 is fully functional and testable independently.
 
@@ -80,19 +80,19 @@
 
 ### Manual Tests for HU-002
 
-- [ ] T019 [P] [US2] Document manual test for marking one pending product as purchased in `specs/001-lista-compras/manual-tests/hu-002-mark-purchased.md`
-- [ ] T020 [P] [US2] Document manual test for toggling a purchased product back to pending in `specs/001-lista-compras/manual-tests/hu-002-toggle-pending.md`
-- [ ] T021 [P] [US2] Document manual test for pending count reaching zero when all products are purchased in `specs/001-lista-compras/manual-tests/hu-002-zero-pending.md`
+- [x] T019 [P] [US2] Document manual test for marking one pending product as purchased in `specs/001-lista-compras/manual-tests/hu-002-mark-purchased.md`
+- [x] T020 [P] [US2] Document manual test for toggling a purchased product back to pending in `specs/001-lista-compras/manual-tests/hu-002-toggle-pending.md`
+- [x] T021 [P] [US2] Document manual test for pending count reaching zero when all products are purchased in `specs/001-lista-compras/manual-tests/hu-002-zero-pending.md`
 
 ### Implementation for HU-002
 
-- [ ] T022 [US2] Implement toggle-purchased action by product id in `js/actions.js`
-- [ ] T023 [US2] Add checkbox or equivalent toggle control for each product in `js/app.js`
-- [ ] T024 [US2] Wire product toggle events to update state and rerender the list in `js/app.js`
-- [ ] T025 [US2] Render purchased products with distinct visual state in `js/app.js`
-- [ ] T026 [US2] Render pending count from state after every add or toggle action in `js/app.js`
-- [ ] T027 [US2] Add purchased-state styling for list items and controls in `css/styles.css`
-- [ ] T028 [US2] Run and record HU-002 manual acceptance results in `specs/001-lista-compras/manual-tests/hu-002-summary.md`
+- [x] T022 [US2] Implement toggle-purchased action by product id in `js/actions.js`
+- [x] T023 [US2] Add checkbox or equivalent toggle control for each product in `js/app.js`
+- [x] T024 [US2] Wire product toggle events to update state and rerender the list in `js/app.js`
+- [x] T025 [US2] Render purchased products with distinct visual state in `js/app.js`
+- [x] T026 [US2] Render pending count from state after every add or toggle action in `js/app.js`
+- [x] T027 [US2] Add purchased-state styling for list items and controls in `css/styles.css`
+- [x] T028 [US2] Run and record HU-002 manual acceptance results in `specs/001-lista-compras/manual-tests/hu-002-summary.md`
 
 **Checkpoint**: HU-001 and HU-002 both work in the same local page.
 
@@ -102,15 +102,15 @@
 
 **Purpose**: Verify acceptance criteria and produce required Scrum evidence for the academic Sprint.
 
-- [ ] T029 Validate SC-001 through SC-005 from `specs/001-lista-compras/spec.md` and record results in `specs/001-lista-compras/manual-tests/acceptance-criteria.md`
-- [ ] T030 Validate UI contract required elements and user actions from `specs/001-lista-compras/contracts/ui-contract.md` in `specs/001-lista-compras/manual-tests/ui-contract.md`
-- [ ] T031 [P] Create Scrum R-1 definition document from current spec context in `docs/scrum/r1-definicion-inicial.md`
-- [ ] T032 [P] Create Scrum R-2 Sprint Planning and Sprint Backlog using this task list in `docs/scrum/r2-sprint-planning.md`
-- [ ] T033 [P] Create Scrum R-3 execution log template for daily progress and increment evidence in `docs/scrum/r3-ejecucion-sprint.md`
-- [ ] T034 [P] Create Scrum R-4 Sprint Review template for acceptance and observations in `docs/scrum/r4-sprint-review.md`
-- [ ] T035 [P] Create Scrum R-5 Sprint Retrospective template for lessons learned and improvement actions in `docs/scrum/r5-retrospective.md`
-- [ ] T036 [P] Create Scrum traceability matrix linking HU-001, HU-002, tasks, acceptance criteria, and evidence in `docs/scrum/matriz-trazabilidad.md`
-- [ ] T037 Update quickstart references to the manual test checklist and Scrum evidence paths in `specs/001-lista-compras/quickstart.md`
+- [x] T029 Validate SC-001 through SC-005 from `specs/001-lista-compras/spec.md` and record results in `specs/001-lista-compras/manual-tests/acceptance-criteria.md`
+- [x] T030 Validate UI contract required elements and user actions from `specs/001-lista-compras/contracts/ui-contract.md` in `specs/001-lista-compras/manual-tests/ui-contract.md`
+- [x] T031 [P] Create Scrum R-1 definition document from current spec context in `docs/scrum/r1-definicion-inicial.md`
+- [x] T032 [P] Create Scrum R-2 Sprint Planning and Sprint Backlog using this task list in `docs/scrum/r2-sprint-planning.md`
+- [x] T033 [P] Create Scrum R-3 execution log template for daily progress and increment evidence in `docs/scrum/r3-ejecucion-sprint.md`
+- [x] T034 [P] Create Scrum R-4 Sprint Review template for acceptance and observations in `docs/scrum/r4-sprint-review.md`
+- [x] T035 [P] Create Scrum R-5 Sprint Retrospective template for lessons learned and improvement actions in `docs/scrum/r5-retrospectiva.md`
+- [x] T036 [P] Create Scrum traceability matrix linking HU-001, HU-002, tasks, acceptance criteria, and evidence in `docs/scrum/matriz-trazabilidad.md`
+- [x] T037 Update quickstart references to the manual test checklist and Scrum evidence paths in `specs/001-lista-compras/quickstart.md`
 
 ---
 
