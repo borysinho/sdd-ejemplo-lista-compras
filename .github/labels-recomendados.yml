@@ -1,0 +1,47 @@
+# Labels recomendados para uso manual en GitHub.
+# GitHub no crea estos labels automaticamente desde este archivo.
+# El equipo debe crearlos o ajustarlos desde la interfaz de GitHub si los usa.
+
+- name: historia-usuario
+  color: "0E8A16"
+  description: "Historia del Product Backlog o seleccionada para un Sprint."
+
+- name: tarea-sprint
+  color: "1D76DB"
+  description: "Tarea tomada desde el Sprint Backlog."
+
+- name: backlog-producto
+  color: "5319E7"
+  description: "Item relacionado con el Product Backlog."
+
+- name: sprint
+  color: "0052CC"
+  description: "Trabajo comprometido o discutido para un Sprint."
+
+- name: impedimento
+  color: "D93F0B"
+  description: "Bloqueo o problema que requiere seguimiento."
+
+- name: mejora
+  color: "FBCA04"
+  description: "Mejora de proceso, herramienta o practica del equipo."
+
+- name: bug
+  color: "B60205"
+  description: "Defecto funcional o tecnico."
+
+- name: documentacion
+  color: "0075CA"
+  description: "Cambio principalmente documental."
+
+- name: evidencia
+  color: "C2E0C6"
+  description: "Referencia de pruebas, commits, ramas, PRs o validacion."
+
+- name: listo-para-review
+  color: "0E8A16"
+  description: "Trabajo listo para revision por otro integrante."
+
+- name: pendiente
+  color: "D4C5F9"
+  description: "Informacion o decision pendiente."
