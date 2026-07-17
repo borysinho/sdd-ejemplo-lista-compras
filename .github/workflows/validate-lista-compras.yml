@@ -1,0 +1,72 @@
+name: Validate lista de compras
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  validate-static-app:
+    name: Validate static app and Scrum evidence
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Check JavaScript syntax
+        run: node --check js/state.js js/actions.js js/app.js
+
+      - name: Check required application files
+        run: |
+          test -f index.html
+          test -f css/styles.css
+          test -f js/state.js
+          test -f js/actions.js
+          test -f js/app.js
+
+      - name: Check Scrum evidence files
+        run: |
+          test -f README.md
+          test -f specs/001-lista-compras/spec.md
+          test -f specs/001-lista-compras/plan.md
+          test -f specs/001-lista-compras/tasks.md
+          test -f docs/scrum/r1-definicion-inicial.md
+          test -f docs/scrum/r2-sprint-planning.md
+          test -f docs/scrum/r3-ejecucion-sprint.md
+          test -f docs/scrum/r4-sprint-review.md
+          test -f docs/scrum/r5-retrospectiva.md
+          test -f docs/scrum/matriz-trazabilidad.md
+          test -f docs/scrum/reporte-sprint.md
+          test -f specs/001-lista-compras/manual-tests/hu-001-summary.md
+          test -f specs/001-lista-compras/manual-tests/hu-002-summary.md
+          test -f specs/001-lista-compras/manual-tests/acceptance-criteria.md
+          test -f specs/001-lista-compras/manual-tests/ui-contract.md
+
+  pr-trace-warning:
+    name: Check PR traceability hint
+    runs-on: ubuntu-latest
+    if: github.event_name == 'pull_request'
+
+    steps:
+      - name: Warn when PR does not mention an issue
+        env:
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: |
+          text="${PR_TITLE}
+          ${PR_BODY}"
+
+          if printf '%s\n' "$text" | grep -Eiq '((close[sd]?|fix(e[sd])?|resolve[sd]?) #[0-9]+|#[0-9]+|GH-[0-9]+|issue[[:space:]]+[#[[:space:]]]*[0-9]+)'; then
+            echo "OK: el PR menciona una referencia de issue."
+          else
+            echo "::warning title=Trazabilidad sugerida::Este PR no menciona un issue. Si corresponde, agrega una referencia como #123 para mejorar la evidencia Scrum."
+          fi

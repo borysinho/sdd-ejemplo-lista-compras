@@ -31,7 +31,7 @@ No requiere servidor, base de datos, cuenta de usuario ni despliegue externo.
 | Rama | Proposito |
 |---|---|
 | `main` | Entrega final revisable. |
-| `feat/hu-001-agregar-producto` | Evidencia de implementacion de HU-001. |
+| `pr/hu-001-agregar-producto` | Evidencia de implementacion de HU-001. |
 | `feat/hu-002-marcar-comprado` | Evidencia de implementacion de HU-002. |
 | `docs/scrum-evidence` | Evidencia documental Scrum. |
 | `sprint-1-entrega` | Integracion final del Sprint 1. |
@@ -41,6 +41,9 @@ No requiere servidor, base de datos, cuenta de usuario ni despliegue externo.
 ```bash
 node --check js/state.js js/actions.js js/app.js
 ```
+
+La misma verificacion basica se ejecuta en GitHub Actions mediante
+`.github/workflows/validate-lista-compras.yml`.
 
 La validacion funcional esta registrada en:
 
