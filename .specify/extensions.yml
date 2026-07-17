@@ -1,0 +1,23 @@
+installed:
+- scrum
+settings:
+  auto_execute_hooks: true
+hooks:
+  after_specify:
+  - extension: scrum
+    command: speckit.scrum.r1
+    enabled: true
+    optional: true
+    priority: 10
+    prompt: Generar definicion inicial R-1 a partir de la especificacion?
+    description: Crea o actualiza el registro R-1 del proyecto.
+    condition: null
+  after_tasks:
+  - extension: scrum
+    command: speckit.scrum.r2
+    enabled: true
+    optional: true
+    priority: 10
+    prompt: Generar Sprint Planning R-2 con las tareas actuales?
+    description: Crea o actualiza el registro R-2 y el Sprint Backlog.
+    condition: null

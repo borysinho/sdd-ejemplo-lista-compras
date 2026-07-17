@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "extensions": {
+    "scrum": {
+      "version": "0.1.1",
+      "source": "local",
+      "manifest_hash": "sha256:01126d7050092509a74de6353fd5dfea6950e2e310f159d82264e72198337085",
+      "enabled": true,
+      "priority": 10,
+      "registered_commands": {
+        "codex": [
+          "speckit.scrum.r1",
+          "speckit.scrum.r2",
+          "speckit.scrum.r3",
+          "speckit.scrum.r4",
+          "speckit.scrum.r5",
+          "speckit.scrum.trace",
+          "speckit.scrum.report",
+          "speckit.scrum.github-setup"
+        ]
+      },
+      "registered_skills": [],
+      "installed_at": "2026-07-17T13:42:59.429016+00:00"
+    }
+  }
+}
